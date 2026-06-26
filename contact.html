@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MainCrafts – Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ══ HEADER ══════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">
+        <span class="logo-icon"><i class="fa-solid fa-cubes-stacked"></i></span>
+        <span class="logo-text">Main<span class="logo-accent">Crafts</span></span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+        <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+
+        <li class="nav__item nav__item--dropdown">
+          <a href="index.html#services" class="nav__link nav__link--dropdown">
+            Services <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <ul class="dropdown__menu">
+            <li>
+              <a href="index.html#services" class="dropdown__link">
+                <i class="fa-solid fa-code"></i>
+                <span><strong>Web Development</strong><small>Custom websites & apps</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="index.html#services" class="dropdown__link">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <span><strong>Mobile Apps</strong><small>iOS & Android solutions</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="index.html#services" class="dropdown__link">
+                <i class="fa-solid fa-cloud"></i>
+                <span><strong>Cloud & DevOps</strong><small>Scalable infrastructure</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="index.html#services" class="dropdown__link">
+                <i class="fa-solid fa-palette"></i>
+                <span><strong>UI/UX Design</strong><small>Beautiful experiences</small></span>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav__item"><a href="contact.html" class="nav__link active">Contact</a></li>
+        <li class="nav__item nav__item--cta">
+          <a href="contact.html" class="btn btn--nav">Get Started</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ══ PAGE HERO ═══════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="page-hero__label"><i class="fa-solid fa-envelope"></i> Contact</span>
+      <h1 class="page-hero__title">Let's <span>Work Together</span></h1>
+      <p class="page-hero__sub">
+        Have a project in mind or just want to say hello? Fill in the form below and I'll get back to you within 24 hours.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT SECTION ════════════════════════════════ -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- ── Left: Info ─────────────────────────────── -->
+        <div class="contact-info">
+          <h2 class="contact-info__title">Get in touch with<br/>MainCrafts</h2>
+          <p class="contact-info__sub">
+            Whether you're looking to start a new project, join the internship program, or just explore what we do — reach out and let's talk.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <div class="contact-card__label">Email</div>
+                <div class="contact-card__value">hr@maincrafts.com</div>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <div>
+                <div class="contact-card__label">Website</div>
+                <div class="contact-card__value">www.maincrafts.com</div>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <i class="fa-solid fa-map-pin"></i>
+              </div>
+              <div>
+                <div class="contact-card__label">Location</div>
+                <div class="contact-card__value">India (Remote-first)</div>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <div class="contact-card__label">Response Time</div>
+                <div class="contact-card__value">Within 24 hours</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Socials -->
+          <div class="footer__socials">
+            <a href="https://github.com/priyanshuu-06" target="_blank" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- ── Right: Form ────────────────────────────── -->
+        <div class="contact-form-wrap">
+
+          <!-- The actual form -->
+          <div id="contactFormEl">
+            <h3 class="form-heading">Send a Message</h3>
+            <p class="form-sub">All fields marked with <span style="color:var(--clr-accent)">*</span> are required.</p>
+
+            <!--
+              TASK 2 REQUIREMENT:
+              form name="contactForm"
+              onsubmit="return validateForm()"
+              JS validates: Name, Email (non-empty + format),
+              Message (non-empty), shows alert + inline errors.
+            -->
+            <form name="contactForm" onsubmit="return validateForm()" novalidate>
+
+              <div class="form-row">
+                <!-- Full Name -->
+                <div class="form-group">
+                  <label for="name">Full Name <span>*</span></label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-control"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                  />
+                  <div class="form-error-msg" id="nameError">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <span>Full name is required.</span>
+                  </div>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                  <label for="email">Email Address <span>*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                  />
+                  <div class="form-error-msg" id="emailError">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <span>A valid email is required.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Subject -->
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  class="form-control"
+                  placeholder="What is this about?"
+                />
+              </div>
+
+              <!-- Phone (optional) -->
+              <div class="form-group">
+                <label for="phone">Phone Number <span style="color:var(--clr-text-muted); font-weight:400;">(optional)</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-control"
+                  placeholder="+91 XXXXX XXXXX"
+                  autocomplete="tel"
+                />
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="message">Message <span>*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-control"
+                  placeholder="Tell me about your project, question, or just say hi..."
+                ></textarea>
+                <div class="form-error-msg" id="messageError">
+                  <i class="fa-solid fa-triangle-exclamation"></i>
+                  <span>Message is required.</span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn--primary form-submit">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Success State -->
+          <div class="form-success" id="formSuccess">
+            <div class="form-success__icon">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. I'll get back to you within 24 hours.</p>
+            <br/>
+            <button
+              class="btn btn--ghost"
+              onclick="document.getElementById('contactFormEl').style.display='block'; document.getElementById('formSuccess').classList.remove('show'); document.getElementById('contactForm').reset();"
+            >
+              <i class="fa-solid fa-arrow-left"></i> Send Another
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MAP / CTA BAR ═══════════════════════════════════ -->
+  <section style="background: var(--clr-bg-2); border-top: 1px solid var(--clr-border); padding: 64px 0; text-align:center;">
+    <div class="container">
+      <h3 style="font-family:var(--font-display); font-size:1.6rem; font-weight:800; color:var(--clr-white); margin-bottom:12px;">
+        Ready to start your internship journey?
+      </h3>
+      <p style="color:var(--clr-text-muted); margin-bottom:28px; font-size:0.97rem;">
+        Apply to the MainCrafts Full Stack Internship program and build real-world projects from day one.
+      </p>
+      <a href="mailto:hr@maincrafts.com" class="btn btn--primary">
+        <i class="fa-solid fa-envelope"></i> Email hr@maincrafts.com
+      </a>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo footer__logo">
+          <span class="logo-icon"><i class="fa-solid fa-cubes-stacked"></i></span>
+          <span class="logo-text">Main<span class="logo-accent">Crafts</span></span>
+        </a>
+        <p class="footer__tagline">Building smarter digital futures, one product at a time.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://github.com/priyanshuu-06" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <div class="footer__col">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="index.html#services">Web Dev</a></li>
+            <li><a href="index.html#services">Mobile Apps</a></li>
+            <li><a href="index.html#services">Cloud</a></li>
+            <li><a href="index.html#services">Design</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="mailto:hr@maincrafts.com">hr@maincrafts.com</a></li>
+            <li><a href="#">www.maincrafts.com</a></li>
+            <li><a href="#">India (Remote)</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2025 MainCrafts. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

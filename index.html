@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MainCrafts – Build Smarter | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ══ HEADER ══════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">
+        <span class="logo-icon"><i class="fa-solid fa-cubes-stacked"></i></span>
+        <span class="logo-text">Main<span class="logo-accent">Crafts</span></span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+        <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+
+        <li class="nav__item nav__item--dropdown">
+          <a href="#services" class="nav__link nav__link--dropdown">
+            Services <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <ul class="dropdown__menu">
+            <li>
+              <a href="#services" class="dropdown__link">
+                <i class="fa-solid fa-code"></i>
+                <span><strong>Web Development</strong><small>Custom websites & apps</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="#services" class="dropdown__link">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <span><strong>Mobile Apps</strong><small>iOS & Android solutions</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="#services" class="dropdown__link">
+                <i class="fa-solid fa-cloud"></i>
+                <span><strong>Cloud & DevOps</strong><small>Scalable infrastructure</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="#services" class="dropdown__link">
+                <i class="fa-solid fa-palette"></i>
+                <span><strong>UI/UX Design</strong><small>Beautiful experiences</small></span>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+        <li class="nav__item nav__item--cta">
+          <a href="contact.html" class="btn btn--nav">Get Started</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ══ HERO ════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero__bg-shapes">
+      <div class="shape shape--1"></div>
+      <div class="shape shape--2"></div>
+      <div class="shape shape--3"></div>
+    </div>
+
+    <div class="container hero__content">
+      <div class="hero__badge">
+        <i class="fa-solid fa-bolt"></i> Now in Beta — Join 5,000+ builders
+      </div>
+
+      <h1 class="hero__title">
+        Build Smarter<br/>with <span class="hero__title--accent">MainCrafts</span>
+      </h1>
+
+      <p class="hero__tagline">
+        The all-in-one platform that turns your boldest ideas into polished digital products — faster, smarter, and beautifully crafted.
+      </p>
+
+      <div class="hero__actions">
+        <a href="contact.html" class="btn btn--primary">
+          <i class="fa-solid fa-rocket"></i> Get Started Free
+        </a>
+        <a href="about.html" class="btn btn--ghost">
+          <i class="fa-solid fa-play"></i> Learn More
+        </a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">99%</span>
+          <span class="stat__label">Uptime SLA</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">50ms</span>
+          <span class="stat__label">Avg. Response</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">200+</span>
+          <span class="stat__label">Integrations</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FEATURES ════════════════════════════════════════ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Why MainCrafts</span>
+        <h2 class="section__title">Everything you need to ship fast</h2>
+        <p class="section__subtitle">Engineered for modern teams who demand performance, reliability, and beautiful developer experience.</p>
+      </div>
+
+      <div class="features__grid">
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3 class="feature-card__title">Blazing Fast</h3>
+          <p class="feature-card__text">Optimized at every layer — CDN edge delivery, auto-scaled infrastructure, and smart asset compression give users sub-50ms responses globally.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3 class="feature-card__title">Fully Responsive</h3>
+          <p class="feature-card__text">Pixel-perfect across every device — mobile, tablet, and desktop — with fluid layouts that adapt intelligently to any screen.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-arrows-up-to-line"></i></div>
+          <h3 class="feature-card__title">Infinitely Scalable</h3>
+          <p class="feature-card__text">From 10 to 10 million users — infrastructure scales automatically with zero configuration changes needed from your team.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3 class="feature-card__title">Enterprise Security</h3>
+          <p class="feature-card__text">SOC 2 Type II certified, end-to-end encryption, and real-time threat monitoring keep your data secure at all times.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 class="feature-card__title">AI-Powered Tools</h3>
+          <p class="feature-card__text">Smart suggestions, auto-completions, and intelligent workflows that make your team 10× more productive from day one.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-plug-circle-bolt"></i></div>
+          <h3 class="feature-card__title">200+ Integrations</h3>
+          <p class="feature-card__text">Connect with your existing stack in minutes — from Slack and GitHub to Stripe and Salesforce, everything just works.</p>
+          <div class="feature-card__glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SERVICES ════════════════════════════════════════ -->
+  <section class="services-preview" id="services">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">What We Offer</span>
+        <h2 class="section__title">Services built for scale</h2>
+        <p class="section__subtitle">From ideation to production — we handle the full stack so you can focus on building great products.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-code"></i></div>
+          <div class="service-card__body">
+            <h4>Web Development</h4>
+            <p>Custom, high-performance websites and web applications built from concept to deployment using modern frameworks and best practices.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div class="service-card__body">
+            <h4>Mobile Apps</h4>
+            <p>Native and cross-platform mobile solutions for iOS and Android that deliver smooth, delightful user experiences across all devices.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-cloud"></i></div>
+          <div class="service-card__body">
+            <h4>Cloud & DevOps</h4>
+            <p>End-to-end cloud architecture, CI/CD pipelines, and infrastructure automation so your releases are fast, safe, and repeatable.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-palette"></i></div>
+          <div class="service-card__body">
+            <h4>UI/UX Design</h4>
+            <p>User-centered design systems and interfaces that balance beauty with functionality — crafted to convert visitors into loyal users.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo footer__logo">
+          <span class="logo-icon"><i class="fa-solid fa-cubes-stacked"></i></span>
+          <span class="logo-text">Main<span class="logo-accent">Crafts</span></span>
+        </a>
+        <p class="footer__tagline">Building smarter digital futures, one product at a time.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <div class="footer__col">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Web Dev</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">Cloud</a></li>
+            <li><a href="#services">Design</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2025 MainCrafts. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

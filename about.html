@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MainCrafts – About | Priyansh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ══ HEADER ══════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">
+        <span class="logo-icon"><i class="fa-solid fa-cubes-stacked"></i></span>
+        <span class="logo-text">Main<span class="logo-accent">Crafts</span></span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+        <li class="nav__item"><a href="about.html" class="nav__link active">About</a></li>
+
+        <li class="nav__item nav__item--dropdown">
+          <a href="index.html#services" class="nav__link nav__link--dropdown">
+            Services <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+          </a>
+          <ul class="dropdown__menu">
+            <li>
+              <a href="index.html#services" class="dropdown__link">
+                <i class="fa-solid fa-code"></i>
+                <span><strong>Web Development</strong><small>Custom websites & apps</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="index.html#services" class="dropdown__link">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <span><strong>Mobile Apps</strong><small>iOS & Android solutions</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="index.html#services" class="dropdown__link">
+                <i class="fa-solid fa-cloud"></i>
+                <span><strong>Cloud & DevOps</strong><small>Scalable infrastructure</small></span>
+              </a>
+            </li>
+            <li>
+              <a href="index.html#services" class="dropdown__link">
+                <i class="fa-solid fa-palette"></i>
+                <span><strong>UI/UX Design</strong><small>Beautiful experiences</small></span>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+        <li class="nav__item nav__item--cta">
+          <a href="contact.html" class="btn btn--nav">Get Started</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ══ PAGE HERO ═══════════════════════════════════════ -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="page-hero__label"><i class="fa-solid fa-user"></i> About Me</span>
+      <h1 class="page-hero__title">Hi, I'm <span>Priyansh</span></h1>
+      <p class="page-hero__sub">
+        Full Stack Web Development Intern at MainCrafts Technology — passionate about building beautiful, fast, and accessible digital experiences.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ MY STORY ════════════════════════════════════════ -->
+  <section class="about-story">
+    <div class="container">
+      <div class="about-story__grid">
+
+        <!-- Avatar / Visual -->
+        <div class="about-story__img">
+          <div style="position:relative; display:inline-block;">
+            <div class="about-story__rings"></div>
+            <div class="about-story__avatar">P</div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-story__content">
+          <span class="section__label">My Story</span>
+          <h2 class="section__title">Turning ideas into<br/>real digital products</h2>
+
+          <p class="about-story__text">
+            I'm Priyansh, a Computer Science student and Full Stack Intern at MainCrafts Technology. I love the intersection of design and engineering — where clean code meets beautiful UI to create experiences that users actually enjoy.
+          </p>
+          <p class="about-story__text">
+            My journey in web development started with curiosity — tinkering with HTML pages and wondering how websites actually work. That curiosity turned into a passion, and now I'm building multi-page responsive websites, learning JavaScript validation, and working my way toward full-stack mastery.
+          </p>
+          <p class="about-story__text">
+            Currently at MainCrafts, I'm working through a hands-on internship program designed to take me from frontend fundamentals all the way to backend integration and deployment.
+          </p>
+
+          <div class="skills-list">
+            <span class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+            <span class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fa-brands fa-react"></i> React (learning)</span>
+            <span class="skill-tag"><i class="fa-brands fa-node-js"></i> Node.js (learning)</span>
+            <span class="skill-tag"><i class="fa-solid fa-database"></i> SQL Basics</span>
+            <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+            <span class="skill-tag"><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span>
+          </div>
+
+          <a href="contact.html" class="btn btn--primary">
+            <i class="fa-solid fa-envelope"></i> Get In Touch
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ VALUES / STATS ══════════════════════════════════ -->
+  <section class="about-values">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">By The Numbers</span>
+        <h2 class="section__title">Progress in action</h2>
+        <p class="section__subtitle">A snapshot of what I've learned, built, and achieved during this internship journey.</p>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-card__num">2+</div>
+          <h4>Tasks Completed</h4>
+          <p>Landing page, multi-page website, form validation — each task building real, portfolio-worthy projects.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__num">500+</div>
+          <h4>Lines of Code</h4>
+          <p>Clean, semantic, well-structured HTML, CSS, and JavaScript written from scratch — no copy-paste shortcuts.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__num">100%</div>
+          <h4>Responsive</h4>
+          <p>Every project is tested and works beautifully on mobile, tablet, and desktop screen sizes.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__num">3</div>
+          <h4>Pages Built</h4>
+          <p>Home, About, Contact — a complete multi-page website with proper navigation and JavaScript validation.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__num">∞</div>
+          <h4>Curiosity</h4>
+          <p>The desire to keep learning, exploring new technologies, and levelling up every single day.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__num">1</div>
+          <h4>Goal</h4>
+          <p>Become a skilled Full Stack Developer capable of building end-to-end digital products from idea to deployment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TIMELINE ════════════════════════════════════════ -->
+  <section class="about-timeline">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">My Journey</span>
+        <h2 class="section__title">Internship roadmap</h2>
+        <p class="section__subtitle">A step-by-step progression through the MainCrafts Full Stack program.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fa-solid fa-check"></i></div>
+          <div class="timeline-body">
+            <div class="timeline-year">Task 1 — Completed</div>
+            <h4>Landing Page with Hero, Features & Navigation</h4>
+            <p>Built a visually stunning single-page site with sticky nav, dropdown menu, hero section, features cards, services, and footer. Fully responsive using CSS Grid & Flexbox.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"><i class="fa-solid fa-spinner fa-spin"></i></div>
+          <div class="timeline-body">
+            <div class="timeline-year">Task 2 — In Progress</div>
+            <h4>Multi-Page Website with Form Validation</h4>
+            <p>Expanding to a 3-page site (Home, About, Contact) with proper page linking, a JavaScript-validated contact form, and consistent responsive design across all pages.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot" style="border-color: var(--clr-border); color: var(--clr-text-muted);"><i class="fa-solid fa-lock"></i></div>
+          <div class="timeline-body">
+            <div class="timeline-year">Task 3 — Upcoming</div>
+            <h4>JavaScript DOM Manipulation</h4>
+            <p>Diving deeper into dynamic interactions — to-do apps, local storage, event-driven programming, and building interactivity without frameworks.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot" style="border-color: var(--clr-border); color: var(--clr-text-muted);"><i class="fa-solid fa-lock"></i></div>
+          <div class="timeline-body">
+            <div class="timeline-year">Task 4 — Upcoming</div>
+            <h4>Backend with Node.js & Express</h4>
+            <p>Building REST APIs, handling form submissions server-side, connecting to a database, and understanding the full request-response cycle.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot" style="border-color: var(--clr-border); color: var(--clr-text-muted);"><i class="fa-solid fa-lock"></i></div>
+          <div class="timeline-body">
+            <div class="timeline-year">Final — Upcoming</div>
+            <h4>Full Stack Capstone Project</h4>
+            <p>A complete full-stack application with frontend, backend, database, authentication, and deployment on GitHub Pages / a cloud platform.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo footer__logo">
+          <span class="logo-icon"><i class="fa-solid fa-cubes-stacked"></i></span>
+          <span class="logo-text">Main<span class="logo-accent">Crafts</span></span>
+        </a>
+        <p class="footer__tagline">Building smarter digital futures, one product at a time.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://github.com/priyanshuu-06" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <div class="footer__col">
+          <h5>Pages</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="index.html#services">Web Dev</a></li>
+            <li><a href="index.html#services">Mobile Apps</a></li>
+            <li><a href="index.html#services">Cloud</a></li>
+            <li><a href="index.html#services">Design</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2025 MainCrafts. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
